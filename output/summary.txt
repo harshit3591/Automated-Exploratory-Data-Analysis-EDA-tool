@@ -1,0 +1,40 @@
+
+================================================================================
+ANALYSIS SUMMARY
+================================================================================
+
+SCHEMA (7 columns):
+--------------------------------------------------------------------------------
+Column                         Type         Missing %  Unique     Card.
+--------------------------------------------------------------------------------
+id                             numeric      0.0        10000      high
+first_name                     categorical  0.0        10         low
+last_name                      categorical  0.0        10         low
+email                          text         0.0        10000      high
+country                        categorical  0.0        10         low
+signup_date                    datetime     0.0        2457       high
+amount                         numeric      0.0        9505       high
+
+
+KEY INSIGHTS (0 total):
+--------------------------------------------------------------------------------
+
+
+RELATIONSHIPS:
+--------------------------------------------------------------------------------
+
+Time Series (2):
+  • id: stable trend (-1.2%)
+  • amount: stable trend (-0.1%)
+
+
+VISUALIZATIONS (6 charts generated):
+--------------------------------------------------------------------------------
+ 1. HISTOGRAM    - Distribution of id
+ 2. HISTOGRAM    - Distribution of amount
+ 3. BAR          - Average id by first_name
+ 4. LINE         - id over Time
+ 5. LINE         - amount over Time
+ 6. HEATMAP      - Correlation Heatmap
+
+================================================================================

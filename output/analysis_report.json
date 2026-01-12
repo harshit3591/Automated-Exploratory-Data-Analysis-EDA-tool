@@ -1,0 +1,165 @@
+{
+  "schema": {
+    "id": {
+      "name": "id",
+      "inferred_type": "numeric",
+      "native_dtype": "int64",
+      "unique_count": 10000,
+      "missing_percentage": 0.0,
+      "cardinality": "high"
+    },
+    "first_name": {
+      "name": "first_name",
+      "inferred_type": "categorical",
+      "native_dtype": "object",
+      "unique_count": 10,
+      "missing_percentage": 0.0,
+      "cardinality": "low"
+    },
+    "last_name": {
+      "name": "last_name",
+      "inferred_type": "categorical",
+      "native_dtype": "object",
+      "unique_count": 10,
+      "missing_percentage": 0.0,
+      "cardinality": "low"
+    },
+    "email": {
+      "name": "email",
+      "inferred_type": "text",
+      "native_dtype": "object",
+      "unique_count": 10000,
+      "missing_percentage": 0.0,
+      "cardinality": "high"
+    },
+    "country": {
+      "name": "country",
+      "inferred_type": "categorical",
+      "native_dtype": "object",
+      "unique_count": 10,
+      "missing_percentage": 0.0,
+      "cardinality": "low"
+    },
+    "signup_date": {
+      "name": "signup_date",
+      "inferred_type": "datetime",
+      "native_dtype": "object",
+      "unique_count": 2457,
+      "missing_percentage": 0.0,
+      "cardinality": "high"
+    },
+    "amount": {
+      "name": "amount",
+      "inferred_type": "numeric",
+      "native_dtype": "float64",
+      "unique_count": 9505,
+      "missing_percentage": 0.0,
+      "cardinality": "high"
+    }
+  },
+  "profile": {
+    "id": {
+      "mean": 5000.5,
+      "median": 5000.5,
+      "std": 2886.8956799071675,
+      "min": 1.0,
+      "max": 10000.0,
+      "q1": 2500.75,
+      "q3": 7500.25,
+      "skewness": 0.0,
+      "kurtosis": -1.2000000240000006,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    },
+    "first_name": {
+      "mode": "Morgan",
+      "mode_frequency": 1042,
+      "mode_percentage": 10.42,
+      "top_categories": {
+        "Morgan": 1042,
+        "Jordan": 1034,
+        "Casey": 1026,
+        "Quinn": 1020,
+        "Taylor": 1019
+      },
+      "entropy": 3.321205226533836,
+      "unique_count": 10
+    },
+    "last_name": {
+      "mode": "White",
+      "mode_frequency": 1067,
+      "mode_percentage": 10.67,
+      "top_categories": {
+        "White": 1067,
+        "Thomas": 1056,
+        "Jackson": 1022,
+        "Brown": 1003,
+        "Anderson": 997
+      },
+      "entropy": 3.320960976796241,
+      "unique_count": 10
+    },
+    "email": {
+      "avg_length": 28.2902,
+      "min_length": 23,
+      "max_length": 31,
+      "unique_count": 10000
+    },
+    "country": {
+      "mode": "Germany",
+      "mode_frequency": 1019,
+      "mode_percentage": 10.19,
+      "top_categories": {
+        "Germany": 1019,
+        "USA": 1018,
+        "Australia": 1017,
+        "France": 1009,
+        "UK": 997
+      },
+      "entropy": 3.3217942277344332,
+      "unique_count": 10
+    },
+    "signup_date": {
+      "min_date": "2018-01-01 00:00:00",
+      "max_date": "2024-11-05 00:00:00",
+      "time_span_days": 2500
+    },
+    "amount": {
+      "mean": 508.471123,
+      "median": 507.915,
+      "std": 287.6719414026956,
+      "min": 10.08,
+      "max": 999.86,
+      "q1": 262.18,
+      "q3": 759.29,
+      "skewness": -0.005323078471221241,
+      "kurtosis": -1.201164510957809,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    }
+  },
+  "relationships": {
+    "correlations": [],
+    "categorical_numeric": [],
+    "time_series": [
+      {
+        "datetime_column": "signup_date",
+        "numeric_column": "id",
+        "trend": "stable",
+        "percent_change": -1.24
+      },
+      {
+        "datetime_column": "signup_date",
+        "numeric_column": "amount",
+        "trend": "stable",
+        "percent_change": -0.06
+      }
+    ]
+  },
+  "insights": [],
+  "metadata": {
+    "total_rows": 10000,
+    "total_columns": 7,
+    "analysis_time": 1.17
+  }
+}
